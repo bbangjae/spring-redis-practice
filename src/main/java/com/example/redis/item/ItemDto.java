@@ -1,4 +1,4 @@
-package com.example.redis;
+package com.example.redis.item;
 
 import java.io.Serializable;
 import lombok.AllArgsConstructor;

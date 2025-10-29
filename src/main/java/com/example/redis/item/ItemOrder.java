@@ -1,4 +1,4 @@
-package com.example.redis;
+package com.example.redis.item;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

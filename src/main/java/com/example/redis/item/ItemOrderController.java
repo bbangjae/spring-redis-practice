@@ -1,6 +1,6 @@
-package com.example.redis;
+package com.example.redis.item;
 
-import com.example.redis.repository.ItemOrderRepository;
+import com.example.redis.item.repository.ItemOrderRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
