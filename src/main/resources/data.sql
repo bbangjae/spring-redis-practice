@@ -49,3 +49,16 @@ VALUES
 
 UPDATE item
 SET price = (price / 1000) * 1000;
+
+INSERT INTO cache_item (name, description, price)
+VALUES
+    ('mouse','purus,',68000),
+    ('monitor','ullamcorper',11000),
+    ('keyboard','magnis dis parturient',37000),
+    ('speaker','faucibus leo, in lobortis',58000),
+    ('mouse','at pretium',61000),
+    ('monitor','massa rutrum',53000),
+    ('keyboard','vulputate dui, nec',10000),
+    ('speaker','gravida sagittis.',18000),
+    ('mouse','tellus. Nunc lectus',81000),
+    ('monitor','sagittis augue,',23000);
